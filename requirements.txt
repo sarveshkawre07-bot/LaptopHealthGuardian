@@ -1,0 +1,7 @@
+streamlit
+psutil
+pandas
+numpy
+plotly
+google-generativeai
+sqlite3
